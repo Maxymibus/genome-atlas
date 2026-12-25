@@ -1,0 +1,1591 @@
+@font-face {
+  font-family: "Phosphor-Duotone";
+  src: url("Phosphor-Duotone.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+.ph-duotone {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: "Phosphor-Duotone" !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.ph-duotone.ph-airplane-tilt:before {
+  content: "\e5d6";
+  opacity: 0.2;
+}
+.ph-duotone.ph-airplane-tilt:after {
+  content: "\e5d7";
+  margin-left: -1em;
+}
+.ph-duotone.ph-alarm:before {
+  content: "\e006";
+  opacity: 0.2;
+}
+.ph-duotone.ph-alarm:after {
+  content: "\e007";
+  margin-left: -1em;
+}
+.ph-duotone.ph-ambulance:before {
+  content: "\e572";
+  opacity: 0.2;
+}
+.ph-duotone.ph-ambulance:after {
+  content: "\e573";
+  margin-left: -1em;
+}
+.ph-duotone.ph-archive:before {
+  content: "\e00c";
+  opacity: 0.2;
+}
+.ph-duotone.ph-archive:after {
+  content: "\e00d";
+  margin-left: -1em;
+}
+.ph-duotone.ph-arrow-down:before {
+  content: "\e03e";
+  opacity: 0.2;
+}
+.ph-duotone.ph-arrow-down:after {
+  content: "\e03f";
+  margin-left: -1em;
+}
+.ph-duotone.ph-arrow-up:before {
+  content: "\e08e";
+  opacity: 0.2;
+}
+.ph-duotone.ph-arrow-up:after {
+  content: "\e08f";
+  margin-left: -1em;
+}
+.ph-duotone.ph-at:before {
+  content: "\e0ac";
+  opacity: 0.2;
+}
+.ph-duotone.ph-at:after {
+  content: "\e0ad";
+  margin-left: -1em;
+}
+.ph-duotone.ph-atom:before {
+  content: "\e5e4";
+  opacity: 0.2;
+}
+.ph-duotone.ph-atom:after {
+  content: "\e5e5";
+  margin-left: -1em;
+}
+.ph-duotone.ph-avocado:before {
+  content: "\ee04";
+  opacity: 0.2;
+}
+.ph-duotone.ph-avocado:after {
+  content: "\ee05";
+  margin-left: -1em;
+}
+.ph-duotone.ph-baby:before {
+  content: "\e774";
+  opacity: 0.2;
+}
+.ph-duotone.ph-baby:after {
+  content: "\e775";
+  margin-left: -1em;
+}
+.ph-duotone.ph-barbell:before {
+  content: "\e0b6";
+  opacity: 0.2;
+}
+.ph-duotone.ph-barbell:after {
+  content: "\e0b7";
+  margin-left: -1em;
+}
+.ph-duotone.ph-battery-medium:before {
+  content: "\e0c6";
+  opacity: 0.2;
+}
+.ph-duotone.ph-battery-medium:after {
+  content: "\e0c7";
+  margin-left: -1em;
+}
+.ph-duotone.ph-bed:before {
+  content: "\e0cc";
+  opacity: 0.2;
+}
+.ph-duotone.ph-bed:after {
+  content: "\e0cd";
+  margin-left: -1em;
+}
+.ph-duotone.ph-beer-bottle:before {
+  content: "\e7b0";
+  opacity: 0.2;
+}
+.ph-duotone.ph-beer-bottle:after {
+  content: "\e7b1";
+  margin-left: -1em;
+}
+.ph-duotone.ph-bell:before {
+  content: "\e0ce";
+  opacity: 0.2;
+}
+.ph-duotone.ph-bell:after {
+  content: "\e0cf";
+  margin-left: -1em;
+}
+.ph-duotone.ph-bicycle:before {
+  content: "\e0d6";
+  opacity: 0.2;
+}
+.ph-duotone.ph-bicycle:after {
+  content: "\e0d7";
+  margin-left: -1em;
+}
+.ph-duotone.ph-boat:before {
+  content: "\e786";
+  opacity: 0.2;
+}
+.ph-duotone.ph-boat:after {
+  content: "\e787";
+  margin-left: -1em;
+}
+.ph-duotone.ph-bone:before {
+  content: "\e7f2";
+  opacity: 0.2;
+}
+.ph-duotone.ph-bone:after {
+  content: "\e7f3";
+  margin-left: -1em;
+}
+.ph-duotone.ph-book-open:before {
+  content: "\e0e6";
+  opacity: 0.2;
+}
+.ph-duotone.ph-book-open:after {
+  content: "\e0e7";
+  margin-left: -1em;
+}
+.ph-duotone.ph-books:before {
+  content: "\e758";
+  opacity: 0.2;
+}
+.ph-duotone.ph-books:after {
+  content: "\e759";
+  margin-left: -1em;
+}
+.ph-duotone.ph-boot:before {
+  content: "\ecca";
+  opacity: 0.2;
+}
+.ph-duotone.ph-boot:after {
+  content: "\eccb";
+  margin-left: -1em;
+}
+.ph-duotone.ph-bowl-food:before {
+  content: "\eaa4";
+  opacity: 0.2;
+}
+.ph-duotone.ph-bowl-food:after {
+  content: "\eaa5";
+  margin-left: -1em;
+}
+.ph-duotone.ph-brain:before {
+  content: "\e74e";
+  opacity: 0.2;
+}
+.ph-duotone.ph-brain:after {
+  content: "\e74f";
+  margin-left: -1em;
+}
+.ph-duotone.ph-bread:before {
+  content: "\e81c";
+  opacity: 0.2;
+}
+.ph-duotone.ph-bread:after {
+  content: "\e81d";
+  margin-left: -1em;
+}
+.ph-duotone.ph-browser:before {
+  content: "\e0f4";
+  opacity: 0.2;
+}
+.ph-duotone.ph-browser:after {
+  content: "\e0f5";
+  margin-left: -1em;
+}
+.ph-duotone.ph-bug:before {
+  content: "\e5f4";
+  opacity: 0.2;
+}
+.ph-duotone.ph-bug:after {
+  content: "\e5f5";
+  margin-left: -1em;
+}
+.ph-duotone.ph-building:before {
+  content: "\e100";
+  opacity: 0.2;
+}
+.ph-duotone.ph-building:after {
+  content: "\e101";
+  margin-left: -1em;
+}
+.ph-duotone.ph-calculator:before {
+  content: "\e538";
+  opacity: 0.2;
+}
+.ph-duotone.ph-calculator:after {
+  content: "\e539";
+  margin-left: -1em;
+}
+.ph-duotone.ph-calendar-check:before {
+  content: "\e712";
+  opacity: 0.2;
+}
+.ph-duotone.ph-calendar-check:after {
+  content: "\e713";
+  margin-left: -1em;
+}
+.ph-duotone.ph-car:before {
+  content: "\e112";
+  opacity: 0.2;
+}
+.ph-duotone.ph-car:after {
+  content: "\e113";
+  margin-left: -1em;
+}
+.ph-duotone.ph-cards:before {
+  content: "\e0f8";
+  opacity: 0.2;
+}
+.ph-duotone.ph-cards:after {
+  content: "\e0f9";
+  margin-left: -1em;
+}
+.ph-duotone.ph-carrot:before {
+  content: "\ed38";
+  opacity: 0.2;
+}
+.ph-duotone.ph-carrot:after {
+  content: "\ed39";
+  margin-left: -1em;
+}
+.ph-duotone.ph-chair:before {
+  content: "\e950";
+  opacity: 0.2;
+}
+.ph-duotone.ph-chair:after {
+  content: "\e951";
+  margin-left: -1em;
+}
+.ph-duotone.ph-chart-line-up:before {
+  content: "\e156";
+  opacity: 0.2;
+}
+.ph-duotone.ph-chart-line-up:after {
+  content: "\e157";
+  margin-left: -1em;
+}
+.ph-duotone.ph-check:before {
+  content: "\e182";
+  opacity: 0.2;
+}
+.ph-duotone.ph-check:after {
+  content: "\e183";
+  margin-left: -1em;
+}
+.ph-duotone.ph-check-circle:before {
+  content: "\e184";
+  opacity: 0.2;
+}
+.ph-duotone.ph-check-circle:after {
+  content: "\e185";
+  margin-left: -1em;
+}
+.ph-duotone.ph-checks:before {
+  content: "\e53a";
+  opacity: 0.2;
+}
+.ph-duotone.ph-checks:after {
+  content: "\e53b";
+  margin-left: -1em;
+}
+.ph-duotone.ph-cheese:before {
+  content: "\e9fe";
+  opacity: 0.2;
+}
+.ph-duotone.ph-cheese:after {
+  content: "\e9ff";
+  margin-left: -1em;
+}
+.ph-duotone.ph-cigarette:before {
+  content: "\ed90";
+  opacity: 0.2;
+}
+.ph-duotone.ph-cigarette:after {
+  content: "\ed91";
+  margin-left: -1em;
+}
+.ph-duotone.ph-circle:before {
+  content: "\e18a";
+  opacity: 0.2;
+}
+.ph-duotone.ph-circle:after {
+  content: "\e18b";
+  margin-left: -1em;
+}
+.ph-duotone.ph-circle-half:before {
+  content: "\e18c";
+  opacity: 0.2;
+}
+.ph-duotone.ph-circle-half:after {
+  content: "\e18d";
+  margin-left: -1em;
+}
+.ph-duotone.ph-clipboard:before {
+  content: "\e196";
+  opacity: 0.2;
+}
+.ph-duotone.ph-clipboard:after {
+  content: "\e197";
+  margin-left: -1em;
+}
+.ph-duotone.ph-clock:before {
+  content: "\e19a";
+  opacity: 0.2;
+}
+.ph-duotone.ph-clock:after {
+  content: "\e19b";
+  margin-left: -1em;
+}
+.ph-duotone.ph-code:before {
+  content: "\e1bc";
+  opacity: 0.2;
+}
+.ph-duotone.ph-code:after {
+  content: "\e1bd";
+  margin-left: -1em;
+}
+.ph-duotone.ph-coffee:before {
+  content: "\e1c2";
+  opacity: 0.2;
+}
+.ph-duotone.ph-coffee:after {
+  content: "\e1c3";
+  margin-left: -1em;
+}
+.ph-duotone.ph-coffee-bean:before {
+  content: "\e1c0";
+  opacity: 0.2;
+}
+.ph-duotone.ph-coffee-bean:after {
+  content: "\e1c1";
+  margin-left: -1em;
+}
+.ph-duotone.ph-columns:before {
+  content: "\e546";
+  opacity: 0.2;
+}
+.ph-duotone.ph-columns:after {
+  content: "\e547";
+  margin-left: -1em;
+}
+.ph-duotone.ph-control:before {
+  content: "\eca6";
+  opacity: 0.2;
+}
+.ph-duotone.ph-control:after {
+  content: "\eca7";
+  margin-left: -1em;
+}
+.ph-duotone.ph-cookie:before {
+  content: "\e6ca";
+  opacity: 0.2;
+}
+.ph-duotone.ph-cookie:after {
+  content: "\e6cb";
+  margin-left: -1em;
+}
+.ph-duotone.ph-copy:before {
+  content: "\e1ca";
+  opacity: 0.2;
+}
+.ph-duotone.ph-copy:after {
+  content: "\e1cb";
+  margin-left: -1em;
+}
+.ph-duotone.ph-cow:before {
+  content: "\eabe";
+  opacity: 0.2;
+}
+.ph-duotone.ph-cow:after {
+  content: "\eabf";
+  margin-left: -1em;
+}
+.ph-duotone.ph-crown:before {
+  content: "\e614";
+  opacity: 0.2;
+}
+.ph-duotone.ph-crown:after {
+  content: "\e615";
+  margin-left: -1em;
+}
+.ph-duotone.ph-cube:before {
+  content: "\e1da";
+  opacity: 0.2;
+}
+.ph-duotone.ph-cube:after {
+  content: "\e1db";
+  margin-left: -1em;
+}
+.ph-duotone.ph-database:before {
+  content: "\e1de";
+  opacity: 0.2;
+}
+.ph-duotone.ph-database:after {
+  content: "\e1df";
+  margin-left: -1em;
+}
+.ph-duotone.ph-disc:before {
+  content: "\e564";
+  opacity: 0.2;
+}
+.ph-duotone.ph-disc:after {
+  content: "\e565";
+  margin-left: -1em;
+}
+.ph-duotone.ph-dna:before {
+  content: "\e924";
+  opacity: 0.2;
+}
+.ph-duotone.ph-dna:after {
+  content: "\e925";
+  margin-left: -1em;
+}
+.ph-duotone.ph-dot:before {
+  content: "\ecde";
+  opacity: 0.2;
+}
+.ph-duotone.ph-dot:after {
+  content: "\ecdf";
+  margin-left: -1em;
+}
+.ph-duotone.ph-dots-nine:before {
+  content: "\e1fc";
+  opacity: 0.2;
+}
+.ph-duotone.ph-dots-nine:after {
+  content: "\e1fd";
+  margin-left: -1em;
+}
+.ph-duotone.ph-drop:before {
+  content: "\e210";
+  opacity: 0.2;
+}
+.ph-duotone.ph-drop:after {
+  content: "\e211";
+  margin-left: -1em;
+}
+.ph-duotone.ph-drop-half:before {
+  content: "\e566";
+  opacity: 0.2;
+}
+.ph-duotone.ph-drop-half:after {
+  content: "\e567";
+  margin-left: -1em;
+}
+.ph-duotone.ph-drop-half-bottom:before {
+  content: "\eb40";
+  opacity: 0.2;
+}
+.ph-duotone.ph-drop-half-bottom:after {
+  content: "\eb41";
+  margin-left: -1em;
+}
+.ph-duotone.ph-drop-simple:before {
+  content: "\ee32";
+  opacity: 0.2;
+}
+.ph-duotone.ph-drop-simple:after {
+  content: "\ee33";
+  margin-left: -1em;
+}
+.ph-duotone.ph-ear:before {
+  content: "\e70c";
+  opacity: 0.2;
+}
+.ph-duotone.ph-ear:after {
+  content: "\e70d";
+  margin-left: -1em;
+}
+.ph-duotone.ph-egg:before {
+  content: "\e812";
+  opacity: 0.2;
+}
+.ph-duotone.ph-egg:after {
+  content: "\e813";
+  margin-left: -1em;
+}
+.ph-duotone.ph-empty:before {
+  content: "\edbc";
+  opacity: 0.2;
+}
+.ph-duotone.ph-empty:after {
+  content: "\edbd";
+  margin-left: -1em;
+}
+.ph-duotone.ph-engine:before {
+  content: "\ea80";
+  opacity: 0.2;
+}
+.ph-duotone.ph-engine:after {
+  content: "\ea81";
+  margin-left: -1em;
+}
+.ph-duotone.ph-exam:before {
+  content: "\e742";
+  opacity: 0.2;
+}
+.ph-duotone.ph-exam:after {
+  content: "\e743";
+  margin-left: -1em;
+}
+.ph-duotone.ph-export:before {
+  content: "\eaf0";
+  opacity: 0.2;
+}
+.ph-duotone.ph-export:after {
+  content: "\eaf1";
+  margin-left: -1em;
+}
+.ph-duotone.ph-eye:before {
+  content: "\e220";
+  opacity: 0.2;
+}
+.ph-duotone.ph-eye:after {
+  content: "\e221";
+  margin-left: -1em;
+}
+.ph-duotone.ph-eye-closed:before {
+  content: "\e222";
+  opacity: 0.2;
+}
+.ph-duotone.ph-eye-closed:after {
+  content: "\e223";
+  margin-left: -1em;
+}
+.ph-duotone.ph-eyeglasses:before {
+  content: "\e7ba";
+  opacity: 0.2;
+}
+.ph-duotone.ph-eyeglasses:after {
+  content: "\e7bb";
+  margin-left: -1em;
+}
+.ph-duotone.ph-eyes:before {
+  content: "\ee5c";
+  opacity: 0.2;
+}
+.ph-duotone.ph-eyes:after {
+  content: "\ee5d";
+  margin-left: -1em;
+}
+.ph-duotone.ph-file:before {
+  content: "\e230";
+  opacity: 0.2;
+}
+.ph-duotone.ph-file:after {
+  content: "\e231";
+  margin-left: -1em;
+}
+.ph-duotone.ph-file-arrow-up:before {
+  content: "\e61e";
+  opacity: 0.2;
+}
+.ph-duotone.ph-file-arrow-up:after {
+  content: "\e61f";
+  margin-left: -1em;
+}
+.ph-duotone.ph-file-text:before {
+  content: "\e23a";
+  opacity: 0.2;
+}
+.ph-duotone.ph-file-text:after {
+  content: "\e23b";
+  margin-left: -1em;
+}
+.ph-duotone.ph-files:before {
+  content: "\e710";
+  opacity: 0.2;
+}
+.ph-duotone.ph-files:after {
+  content: "\e711";
+  margin-left: -1em;
+}
+.ph-duotone.ph-fingerprint:before {
+  content: "\e23e";
+  opacity: 0.2;
+}
+.ph-duotone.ph-fingerprint:after {
+  content: "\e23f";
+  margin-left: -1em;
+}
+.ph-duotone.ph-fire:before {
+  content: "\e242";
+  opacity: 0.2;
+}
+.ph-duotone.ph-fire:after {
+  content: "\e243";
+  margin-left: -1em;
+}
+.ph-duotone.ph-first-aid-kit:before {
+  content: "\e570";
+  opacity: 0.2;
+}
+.ph-duotone.ph-first-aid-kit:after {
+  content: "\e571";
+  margin-left: -1em;
+}
+.ph-duotone.ph-fish:before {
+  content: "\e728";
+  opacity: 0.2;
+}
+.ph-duotone.ph-fish:after {
+  content: "\e729";
+  margin-left: -1em;
+}
+.ph-duotone.ph-flag:before {
+  content: "\e244";
+  opacity: 0.2;
+}
+.ph-duotone.ph-flag:after {
+  content: "\e245";
+  margin-left: -1em;
+}
+.ph-duotone.ph-flask:before {
+  content: "\e79e";
+  opacity: 0.2;
+}
+.ph-duotone.ph-flask:after {
+  content: "\e79f";
+  margin-left: -1em;
+}
+.ph-duotone.ph-flower:before {
+  content: "\e75e";
+  opacity: 0.2;
+}
+.ph-duotone.ph-flower:after {
+  content: "\e75f";
+  margin-left: -1em;
+}
+.ph-duotone.ph-flower-lotus:before {
+  content: "\e6cc";
+  opacity: 0.2;
+}
+.ph-duotone.ph-flower-lotus:after {
+  content: "\e6cd";
+  margin-left: -1em;
+}
+.ph-duotone.ph-fork-knife:before {
+  content: "\e262";
+  opacity: 0.2;
+}
+.ph-duotone.ph-fork-knife:after {
+  content: "\e263";
+  margin-left: -1em;
+}
+.ph-duotone.ph-function:before {
+  content: "\ebe4";
+  opacity: 0.2;
+}
+.ph-duotone.ph-function:after {
+  content: "\ebe5";
+  margin-left: -1em;
+}
+.ph-duotone.ph-gauge:before {
+  content: "\e628";
+  opacity: 0.2;
+}
+.ph-duotone.ph-gauge:after {
+  content: "\e629";
+  margin-left: -1em;
+}
+.ph-duotone.ph-gender-female:before {
+  content: "\e6e0";
+  opacity: 0.2;
+}
+.ph-duotone.ph-gender-female:after {
+  content: "\e6e1";
+  margin-left: -1em;
+}
+.ph-duotone.ph-gender-male:before {
+  content: "\e6e2";
+  opacity: 0.2;
+}
+.ph-duotone.ph-gender-male:after {
+  content: "\e6e3";
+  margin-left: -1em;
+}
+.ph-duotone.ph-globe-hemisphere-west:before {
+  content: "\e28c";
+  opacity: 0.2;
+}
+.ph-duotone.ph-globe-hemisphere-west:after {
+  content: "\e28d";
+  margin-left: -1em;
+}
+.ph-duotone.ph-grains:before {
+  content: "\ec68";
+  opacity: 0.2;
+}
+.ph-duotone.ph-grains:after {
+  content: "\ec69";
+  margin-left: -1em;
+}
+.ph-duotone.ph-hair-dryer:before {
+  content: "\ea66";
+  opacity: 0.2;
+}
+.ph-duotone.ph-hair-dryer:after {
+  content: "\ea67";
+  margin-left: -1em;
+}
+.ph-duotone.ph-hand:before {
+  content: "\e298";
+  opacity: 0.2;
+}
+.ph-duotone.ph-hand:after {
+  content: "\e299";
+  margin-left: -1em;
+}
+.ph-duotone.ph-hand-heart:before {
+  content: "\e810";
+  opacity: 0.2;
+}
+.ph-duotone.ph-hand-heart:after {
+  content: "\e811";
+  margin-left: -1em;
+}
+.ph-duotone.ph-hand-palm:before {
+  content: "\e57e";
+  opacity: 0.2;
+}
+.ph-duotone.ph-hand-palm:after {
+  content: "\e57f";
+  margin-left: -1em;
+}
+.ph-duotone.ph-hand-soap:before {
+  content: "\e630";
+  opacity: 0.2;
+}
+.ph-duotone.ph-hand-soap:after {
+  content: "\e631";
+  margin-left: -1em;
+}
+.ph-duotone.ph-hash:before {
+  content: "\e2a2";
+  opacity: 0.2;
+}
+.ph-duotone.ph-hash:after {
+  content: "\e2a3";
+  margin-left: -1em;
+}
+.ph-duotone.ph-head-circuit:before {
+  content: "\e7d4";
+  opacity: 0.2;
+}
+.ph-duotone.ph-head-circuit:after {
+  content: "\e7d5";
+  margin-left: -1em;
+}
+.ph-duotone.ph-headphones:before {
+  content: "\e2a6";
+  opacity: 0.2;
+}
+.ph-duotone.ph-headphones:after {
+  content: "\e2a7";
+  margin-left: -1em;
+}
+.ph-duotone.ph-heart:before {
+  content: "\e2a8";
+  opacity: 0.2;
+}
+.ph-duotone.ph-heart:after {
+  content: "\e2a9";
+  margin-left: -1em;
+}
+.ph-duotone.ph-heart-half:before {
+  content: "\ec48";
+  opacity: 0.2;
+}
+.ph-duotone.ph-heart-half:after {
+  content: "\ec49";
+  margin-left: -1em;
+}
+.ph-duotone.ph-heartbeat:before {
+  content: "\e2ac";
+  opacity: 0.2;
+}
+.ph-duotone.ph-heartbeat:after {
+  content: "\e2ad";
+  margin-left: -1em;
+}
+.ph-duotone.ph-house-simple:before {
+  content: "\e2c6";
+  opacity: 0.2;
+}
+.ph-duotone.ph-house-simple:after {
+  content: "\e2c7";
+  margin-left: -1em;
+}
+.ph-duotone.ph-info:before {
+  content: "\e2ce";
+  opacity: 0.2;
+}
+.ph-duotone.ph-info:after {
+  content: "\e2cf";
+  margin-left: -1em;
+}
+.ph-duotone.ph-intersect:before {
+  content: "\e2d2";
+  opacity: 0.2;
+}
+.ph-duotone.ph-intersect:after {
+  content: "\e2d3";
+  margin-left: -1em;
+}
+.ph-duotone.ph-island:before {
+  content: "\ee06";
+  opacity: 0.2;
+}
+.ph-duotone.ph-island:after {
+  content: "\ee07";
+  margin-left: -1em;
+}
+.ph-duotone.ph-key:before {
+  content: "\e2d6";
+  opacity: 0.2;
+}
+.ph-duotone.ph-key:after {
+  content: "\e2d7";
+  margin-left: -1em;
+}
+.ph-duotone.ph-leaf:before {
+  content: "\e2da";
+  opacity: 0.2;
+}
+.ph-duotone.ph-leaf:after {
+  content: "\e2db";
+  margin-left: -1em;
+}
+.ph-duotone.ph-lightbulb:before {
+  content: "\e2dc";
+  opacity: 0.2;
+}
+.ph-duotone.ph-lightbulb:after {
+  content: "\e2dd";
+  margin-left: -1em;
+}
+.ph-duotone.ph-lightning:before {
+  content: "\e2de";
+  opacity: 0.2;
+}
+.ph-duotone.ph-lightning:after {
+  content: "\e2df";
+  margin-left: -1em;
+}
+.ph-duotone.ph-link:before {
+  content: "\e2e2";
+  opacity: 0.2;
+}
+.ph-duotone.ph-link:after {
+  content: "\e2e3";
+  margin-left: -1em;
+}
+.ph-duotone.ph-list:before {
+  content: "\e2f0";
+  opacity: 0.2;
+}
+.ph-duotone.ph-list:after {
+  content: "\e2f1";
+  margin-left: -1em;
+}
+.ph-duotone.ph-list-checks:before {
+  content: "\eadc";
+  opacity: 0.2;
+}
+.ph-duotone.ph-list-checks:after {
+  content: "\eadd";
+  margin-left: -1em;
+}
+.ph-duotone.ph-list-magnifying-glass:before {
+  content: "\ebe0";
+  opacity: 0.2;
+}
+.ph-duotone.ph-list-magnifying-glass:after {
+  content: "\ebe1";
+  margin-left: -1em;
+}
+.ph-duotone.ph-log:before {
+  content: "\ed82";
+  opacity: 0.2;
+}
+.ph-duotone.ph-log:after {
+  content: "\ed83";
+  margin-left: -1em;
+}
+.ph-duotone.ph-magnet:before {
+  content: "\e680";
+  opacity: 0.2;
+}
+.ph-duotone.ph-magnet:after {
+  content: "\e681";
+  margin-left: -1em;
+}
+.ph-duotone.ph-magnifying-glass:before {
+  content: "\e30c";
+  opacity: 0.2;
+}
+.ph-duotone.ph-magnifying-glass:after {
+  content: "\e30d";
+  margin-left: -1em;
+}
+.ph-duotone.ph-memory:before {
+  content: "\e9c4";
+  opacity: 0.2;
+}
+.ph-duotone.ph-memory:after {
+  content: "\e9c5";
+  margin-left: -1em;
+}
+.ph-duotone.ph-minus-circle:before {
+  content: "\e32c";
+  opacity: 0.2;
+}
+.ph-duotone.ph-minus-circle:after {
+  content: "\e32d";
+  margin-left: -1em;
+}
+.ph-duotone.ph-monitor:before {
+  content: "\e32e";
+  opacity: 0.2;
+}
+.ph-duotone.ph-monitor:after {
+  content: "\e32f";
+  margin-left: -1em;
+}
+.ph-duotone.ph-moon-stars:before {
+  content: "\e58e";
+  opacity: 0.2;
+}
+.ph-duotone.ph-moon-stars:after {
+  content: "\e58f";
+  margin-left: -1em;
+}
+.ph-duotone.ph-note:before {
+  content: "\e348";
+  opacity: 0.2;
+}
+.ph-duotone.ph-note:after {
+  content: "\e349";
+  margin-left: -1em;
+}
+.ph-duotone.ph-option:before {
+  content: "\e8a8";
+  opacity: 0.2;
+}
+.ph-duotone.ph-option:after {
+  content: "\e8a9";
+  margin-left: -1em;
+}
+.ph-duotone.ph-orange:before {
+  content: "\ee40";
+  opacity: 0.2;
+}
+.ph-duotone.ph-orange:after {
+  content: "\ee41";
+  margin-left: -1em;
+}
+.ph-duotone.ph-orange-slice:before {
+  content: "\ed36";
+  opacity: 0.2;
+}
+.ph-duotone.ph-orange-slice:after {
+  content: "\ed37";
+  margin-left: -1em;
+}
+.ph-duotone.ph-park:before {
+  content: "\ecb2";
+  opacity: 0.2;
+}
+.ph-duotone.ph-park:after {
+  content: "\ecb3";
+  margin-left: -1em;
+}
+.ph-duotone.ph-path:before {
+  content: "\e39c";
+  opacity: 0.2;
+}
+.ph-duotone.ph-path:after {
+  content: "\e39d";
+  margin-left: -1em;
+}
+.ph-duotone.ph-pen:before {
+  content: "\e3aa";
+  opacity: 0.2;
+}
+.ph-duotone.ph-pen:after {
+  content: "\e3ab";
+  margin-left: -1em;
+}
+.ph-duotone.ph-percent:before {
+  content: "\e3b6";
+  opacity: 0.2;
+}
+.ph-duotone.ph-percent:after {
+  content: "\e3b7";
+  margin-left: -1em;
+}
+.ph-duotone.ph-person:before {
+  content: "\e3a8";
+  opacity: 0.2;
+}
+.ph-duotone.ph-person:after {
+  content: "\e3a9";
+  margin-left: -1em;
+}
+.ph-duotone.ph-person-simple:before {
+  content: "\e72e";
+  opacity: 0.2;
+}
+.ph-duotone.ph-person-simple:after {
+  content: "\e72f";
+  margin-left: -1em;
+}
+.ph-duotone.ph-person-simple-run:before {
+  content: "\e730";
+  opacity: 0.2;
+}
+.ph-duotone.ph-person-simple-run:after {
+  content: "\e731";
+  margin-left: -1em;
+}
+.ph-duotone.ph-phone:before {
+  content: "\e3b8";
+  opacity: 0.2;
+}
+.ph-duotone.ph-phone:after {
+  content: "\e3b9";
+  margin-left: -1em;
+}
+.ph-duotone.ph-piggy-bank:before {
+  content: "\ea04";
+  opacity: 0.2;
+}
+.ph-duotone.ph-piggy-bank:after {
+  content: "\ea05";
+  margin-left: -1em;
+}
+.ph-duotone.ph-pill:before {
+  content: "\e700";
+  opacity: 0.2;
+}
+.ph-duotone.ph-pill:after {
+  content: "\e701";
+  margin-left: -1em;
+}
+.ph-duotone.ph-placeholder:before {
+  content: "\e650";
+  opacity: 0.2;
+}
+.ph-duotone.ph-placeholder:after {
+  content: "\e651";
+  margin-left: -1em;
+}
+.ph-duotone.ph-plant:before {
+  content: "\ebae";
+  opacity: 0.2;
+}
+.ph-duotone.ph-plant:after {
+  content: "\ebaf";
+  margin-left: -1em;
+}
+.ph-duotone.ph-play:before {
+  content: "\e3d0";
+  opacity: 0.2;
+}
+.ph-duotone.ph-play:after {
+  content: "\e3d1";
+  margin-left: -1em;
+}
+.ph-duotone.ph-plug:before {
+  content: "\e946";
+  opacity: 0.2;
+}
+.ph-duotone.ph-plug:after {
+  content: "\e947";
+  margin-left: -1em;
+}
+.ph-duotone.ph-plugs:before {
+  content: "\eb56";
+  opacity: 0.2;
+}
+.ph-duotone.ph-plugs:after {
+  content: "\eb57";
+  margin-left: -1em;
+}
+.ph-duotone.ph-plus:before {
+  content: "\e3d4";
+  opacity: 0.2;
+}
+.ph-duotone.ph-plus:after {
+  content: "\e3d5";
+  margin-left: -1em;
+}
+.ph-duotone.ph-power:before {
+  content: "\e3da";
+  opacity: 0.2;
+}
+.ph-duotone.ph-power:after {
+  content: "\e3db";
+  margin-left: -1em;
+}
+.ph-duotone.ph-prescription:before {
+  content: "\e7a2";
+  opacity: 0.2;
+}
+.ph-duotone.ph-prescription:after {
+  content: "\e7a3";
+  margin-left: -1em;
+}
+.ph-duotone.ph-pulse:before {
+  content: "\e000";
+  opacity: 0.2;
+}
+.ph-duotone.ph-pulse:after {
+  content: "\e001";
+  margin-left: -1em;
+}
+.ph-duotone.ph-question:before {
+  content: "\e3e8";
+  opacity: 0.2;
+}
+.ph-duotone.ph-question:after {
+  content: "\e3eb";
+  margin-left: -1em;
+}
+.ph-duotone.ph-record:before {
+  content: "\e3ee";
+  opacity: 0.2;
+}
+.ph-duotone.ph-record:after {
+  content: "\e3f3";
+  margin-left: -1em;
+}
+.ph-duotone.ph-repeat:before {
+  content: "\e3f6";
+  opacity: 0.2;
+}
+.ph-duotone.ph-repeat:after {
+  content: "\e3f9";
+  margin-left: -1em;
+}
+.ph-duotone.ph-rows:before {
+  content: "\e5a2";
+  opacity: 0.2;
+}
+.ph-duotone.ph-rows:after {
+  content: "\e5a3";
+  margin-left: -1em;
+}
+.ph-duotone.ph-ruler:before {
+  content: "\e6b8";
+  opacity: 0.2;
+}
+.ph-duotone.ph-ruler:after {
+  content: "\e6b9";
+  margin-left: -1em;
+}
+.ph-duotone.ph-scales:before {
+  content: "\e750";
+  opacity: 0.2;
+}
+.ph-duotone.ph-scales:after {
+  content: "\e751";
+  margin-left: -1em;
+}
+.ph-duotone.ph-scan:before {
+  content: "\ebb6";
+  opacity: 0.2;
+}
+.ph-duotone.ph-scan:after {
+  content: "\ebb7";
+  margin-left: -1em;
+}
+.ph-duotone.ph-scissors:before {
+  content: "\eae0";
+  opacity: 0.2;
+}
+.ph-duotone.ph-scissors:after {
+  content: "\eae1";
+  margin-left: -1em;
+}
+.ph-duotone.ph-scroll:before {
+  content: "\eb7a";
+  opacity: 0.2;
+}
+.ph-duotone.ph-scroll:after {
+  content: "\eb7b";
+  margin-left: -1em;
+}
+.ph-duotone.ph-seal-check:before {
+  content: "\e606";
+  opacity: 0.2;
+}
+.ph-duotone.ph-seal-check:after {
+  content: "\e607";
+  margin-left: -1em;
+}
+.ph-duotone.ph-selection:before {
+  content: "\e69a";
+  opacity: 0.2;
+}
+.ph-duotone.ph-selection:after {
+  content: "\e69b";
+  margin-left: -1em;
+}
+.ph-duotone.ph-shapes:before {
+  content: "\ec5e";
+  opacity: 0.2;
+}
+.ph-duotone.ph-shapes:after {
+  content: "\ec5f";
+  margin-left: -1em;
+}
+.ph-duotone.ph-share:before {
+  content: "\e406";
+  opacity: 0.2;
+}
+.ph-duotone.ph-share:after {
+  content: "\e409";
+  margin-left: -1em;
+}
+.ph-duotone.ph-shield-check:before {
+  content: "\e40c";
+  opacity: 0.2;
+}
+.ph-duotone.ph-shield-check:after {
+  content: "\e40f";
+  margin-left: -1em;
+}
+.ph-duotone.ph-shield-warning:before {
+  content: "\e412";
+  opacity: 0.2;
+}
+.ph-duotone.ph-shield-warning:after {
+  content: "\e414";
+  margin-left: -1em;
+}
+.ph-duotone.ph-smiley:before {
+  content: "\e436";
+  opacity: 0.2;
+}
+.ph-duotone.ph-smiley:after {
+  content: "\e437";
+  margin-left: -1em;
+}
+.ph-duotone.ph-sparkle:before {
+  content: "\e6a2";
+  opacity: 0.2;
+}
+.ph-duotone.ph-sparkle:after {
+  content: "\e6a3";
+  margin-left: -1em;
+}
+.ph-duotone.ph-stack:before {
+  content: "\e466";
+  opacity: 0.2;
+}
+.ph-duotone.ph-stack:after {
+  content: "\e467";
+  margin-left: -1em;
+}
+.ph-duotone.ph-steps:before {
+  content: "\ecbe";
+  opacity: 0.2;
+}
+.ph-duotone.ph-steps:after {
+  content: "\ecbf";
+  margin-left: -1em;
+}
+.ph-duotone.ph-stethoscope:before {
+  content: "\e7ea";
+  opacity: 0.2;
+}
+.ph-duotone.ph-stethoscope:after {
+  content: "\e7eb";
+  margin-left: -1em;
+}
+.ph-duotone.ph-stool:before {
+  content: "\ea44";
+  opacity: 0.2;
+}
+.ph-duotone.ph-stool:after {
+  content: "\ea45";
+  margin-left: -1em;
+}
+.ph-duotone.ph-stop:before {
+  content: "\e46c";
+  opacity: 0.2;
+}
+.ph-duotone.ph-stop:after {
+  content: "\e46d";
+  margin-left: -1em;
+}
+.ph-duotone.ph-sun:before {
+  content: "\e472";
+  opacity: 0.2;
+}
+.ph-duotone.ph-sun:after {
+  content: "\e473";
+  margin-left: -1em;
+}
+.ph-duotone.ph-sun-dim:before {
+  content: "\e474";
+  opacity: 0.2;
+}
+.ph-duotone.ph-sun-dim:after {
+  content: "\e475";
+  margin-left: -1em;
+}
+.ph-duotone.ph-sun-horizon:before {
+  content: "\e5b6";
+  opacity: 0.2;
+}
+.ph-duotone.ph-sun-horizon:after {
+  content: "\e5b7";
+  margin-left: -1em;
+}
+.ph-duotone.ph-swap:before {
+  content: "\e83c";
+  opacity: 0.2;
+}
+.ph-duotone.ph-swap:after {
+  content: "\e83d";
+  margin-left: -1em;
+}
+.ph-duotone.ph-syringe:before {
+  content: "\e968";
+  opacity: 0.2;
+}
+.ph-duotone.ph-syringe:after {
+  content: "\e969";
+  margin-left: -1em;
+}
+.ph-duotone.ph-table:before {
+  content: "\e476";
+  opacity: 0.2;
+}
+.ph-duotone.ph-table:after {
+  content: "\e477";
+  margin-left: -1em;
+}
+.ph-duotone.ph-tag:before {
+  content: "\e478";
+  opacity: 0.2;
+}
+.ph-duotone.ph-tag:after {
+  content: "\e479";
+  margin-left: -1em;
+}
+.ph-duotone.ph-target:before {
+  content: "\e47c";
+  opacity: 0.2;
+}
+.ph-duotone.ph-target:after {
+  content: "\e47d";
+  margin-left: -1em;
+}
+.ph-duotone.ph-test-tube:before {
+  content: "\e7a0";
+  opacity: 0.2;
+}
+.ph-duotone.ph-test-tube:after {
+  content: "\e7a1";
+  margin-left: -1em;
+}
+.ph-duotone.ph-thermometer:before {
+  content: "\e5c6";
+  opacity: 0.2;
+}
+.ph-duotone.ph-thermometer:after {
+  content: "\e5c7";
+  margin-left: -1em;
+}
+.ph-duotone.ph-tire:before {
+  content: "\edd2";
+  opacity: 0.2;
+}
+.ph-duotone.ph-tire:after {
+  content: "\edd3";
+  margin-left: -1em;
+}
+.ph-duotone.ph-tooth:before {
+  content: "\e9cc";
+  opacity: 0.2;
+}
+.ph-duotone.ph-tooth:after {
+  content: "\e9cd";
+  margin-left: -1em;
+}
+.ph-duotone.ph-train:before {
+  content: "\e496";
+  opacity: 0.2;
+}
+.ph-duotone.ph-train:after {
+  content: "\e497";
+  margin-left: -1em;
+}
+.ph-duotone.ph-trash:before {
+  content: "\e4a6";
+  opacity: 0.2;
+}
+.ph-duotone.ph-trash:after {
+  content: "\e4a7";
+  margin-left: -1em;
+}
+.ph-duotone.ph-tree:before {
+  content: "\e6da";
+  opacity: 0.2;
+}
+.ph-duotone.ph-tree:after {
+  content: "\e6db";
+  margin-left: -1em;
+}
+.ph-duotone.ph-tree-structure:before {
+  content: "\e67c";
+  opacity: 0.2;
+}
+.ph-duotone.ph-tree-structure:after {
+  content: "\e67d";
+  margin-left: -1em;
+}
+.ph-duotone.ph-trend-down:before {
+  content: "\e4ac";
+  opacity: 0.2;
+}
+.ph-duotone.ph-trend-down:after {
+  content: "\e4ad";
+  margin-left: -1em;
+}
+.ph-duotone.ph-trend-up:before {
+  content: "\e4ae";
+  opacity: 0.2;
+}
+.ph-duotone.ph-trend-up:after {
+  content: "\e4af";
+  margin-left: -1em;
+}
+.ph-duotone.ph-upload:before {
+  content: "\e4be";
+  opacity: 0.2;
+}
+.ph-duotone.ph-upload:after {
+  content: "\e4bf";
+  margin-left: -1em;
+}
+.ph-duotone.ph-user:before {
+  content: "\e4c2";
+  opacity: 0.2;
+}
+.ph-duotone.ph-user:after {
+  content: "\e4c3";
+  margin-left: -1em;
+}
+.ph-duotone.ph-users:before {
+  content: "\e4d6";
+  opacity: 0.2;
+}
+.ph-duotone.ph-users:after {
+  content: "\e4d7";
+  margin-left: -1em;
+}
+.ph-duotone.ph-users-three:before {
+  content: "\e68e";
+  opacity: 0.2;
+}
+.ph-duotone.ph-users-three:after {
+  content: "\e68f";
+  margin-left: -1em;
+}
+.ph-duotone.ph-virus:before {
+  content: "\e7d6";
+  opacity: 0.2;
+}
+.ph-duotone.ph-virus:after {
+  content: "\e7d7";
+  margin-left: -1em;
+}
+.ph-duotone.ph-wall:before {
+  content: "\e688";
+  opacity: 0.2;
+}
+.ph-duotone.ph-wall:after {
+  content: "\e689";
+  margin-left: -1em;
+}
+.ph-duotone.ph-warning:before {
+  content: "\e4e0";
+  opacity: 0.2;
+}
+.ph-duotone.ph-warning:after {
+  content: "\e4e1";
+  margin-left: -1em;
+}
+.ph-duotone.ph-watch:before {
+  content: "\e4e6";
+  opacity: 0.2;
+}
+.ph-duotone.ph-watch:after {
+  content: "\e4e7";
+  margin-left: -1em;
+}
+.ph-duotone.ph-waves:before {
+  content: "\e6de";
+  opacity: 0.2;
+}
+.ph-duotone.ph-waves:after {
+  content: "\e6df";
+  margin-left: -1em;
+}
+.ph-duotone.ph-wind:before {
+  content: "\e5d2";
+  opacity: 0.2;
+}
+.ph-duotone.ph-wind:after {
+  content: "\e5d3";
+  margin-left: -1em;
+}
+.ph-duotone.ph-wine:before {
+  content: "\e6b2";
+  opacity: 0.2;
+}
+.ph-duotone.ph-wine:after {
+  content: "\e6b3";
+  margin-left: -1em;
+}
+.ph-duotone.ph-x:before {
+  content: "\e4f6";
+  opacity: 0.2;
+}
+.ph-duotone.ph-x:after {
+  content: "\e4f7";
+  margin-left: -1em;
+}
