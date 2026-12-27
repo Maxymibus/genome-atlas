@@ -789,6 +789,14 @@
   content: "\e629";
   margin-left: -1em;
 }
+.ph-duotone.ph-gear-six:before {
+  content: "\e272";
+  opacity: 0.2;
+}
+.ph-duotone.ph-gear-six:after {
+  content: "\e273";
+  margin-left: -1em;
+}
 .ph-duotone.ph-gender-female:before {
   content: "\e6e0";
   opacity: 0.2;
@@ -1115,6 +1123,14 @@
 }
 .ph-duotone.ph-note:after {
   content: "\e349";
+  margin-left: -1em;
+}
+.ph-duotone.ph-notebook:before {
+  content: "\e34e";
+  opacity: 0.2;
+}
+.ph-duotone.ph-notebook:after {
+  content: "\e34f";
   margin-left: -1em;
 }
 .ph-duotone.ph-option:before {
