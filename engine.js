@@ -206,7 +206,29 @@ var Engine = (() => {
     if (!best) return null; const [x, c] = best, t = freq(id, al, mix), a = V[x][5][1], q = freq(x, a, mix); if (!(q > .001 && q < .999)) return null;
     const k = w * c * (al === V[id][5][1] ? 1 : -1) * Math.sqrt(t * (1 - t) / (q * (1 - q))); return { x, a, q, w: k, r2: c * c, d: count(G, x, a) };
   }
+  // Larger published scores, read by place (GRCh37). Used when the file holds at least nine tenths of a score's weight
+  let B = null; const bin = t => typeof Buffer !== 'undefined' ? new Uint8Array(Buffer.from(t, 'base64')) : Uint8Array.from(atob(t), c => c.charCodeAt(0));
+  function loadBig(D) {
+    const m = bin(D.mk), fr = bin(D.fr), PAIR = ['AC', 'AG', 'CA', 'CT', 'GA', 'GT', 'TC', 'TG'], n = fr.length / 5, ch = new Uint8Array(n), pos = new Int32Array(n), al = new Uint8Array(n), at = new Map(); let i = 0, j = 0, c = 0, p = 0;
+    const vi = b => { let v = 0, s = 0, x; do { x = b[i++]; v |= (x & 127) << s; s += 7; } while (x & 128); return v; };
+    while (i < m.length) { let a = m[i++]; if (a === 255) { c = vi(m); p = 0; a = m[i++]; } p += vi(m); ch[j] = c; pos[j] = p; al[j] = a; at.set(c * 3e8 + p, j); j++; }
+    const S = {}; for (const k in D.S) { const b = bin(D.S[k].w), ix = new Int32Array(D.S[k].n), w = new Int16Array(D.S[k].n); i = 0; let q = 0; for (let t = 0; t < ix.length; t++) { q += vi(b); ix[t] = q; w[t] = b[i] | b[i + 1] << 8; i += 2; } S[k] = { ...D.S[k], ix, w }; } B = { ch, pos, al, fr, at, S, PAIR };
+  }
+  function bigRead(G) {
+    if (G.big) return G.big; const s = G.store, d = new Int8Array(B.ch.length).fill(3), rs = new Int32Array(B.ch.length);
+    for (let i = 0; i < s.n; i++) { if (s.ch[i] > 22) continue; const j = B.at.get(s.ch[i] * 3e8 + s.pos[i]); if (j === undefined) continue; const a = LET[s.gt[i] >> 3], b = LET[s.gt[i] & 7], P = B.PAIR[B.al[j]]; if (!P.includes(a) || !P.includes(b) || (s.gt[i] & 7) > 4) continue; d[j] = (a === P[1]) + (b === P[1]); rs[j] = s.rs[i]; }
+    return G.big = { d, rs };
+  }
+  function bigScore(G, key, mix) {
+    const D = B?.S[key]; if (!D || G.build !== 37 || G.sample) return null; const { d, rs } = bigRead(G); let sum = 0, all = 0, got = 0, n = 0; const parts = [];
+    const m = D.m.reduce((s, x, q) => s + x * mix[q], 0), sd = Math.sqrt(D.sd.reduce((s, x, q) => s + mix[q] * (x * x + (D.m[q] - m) ** 2), 0)), u = 1 / sd;
+    for (let t = 0; t < D.ix.length; t++) { const j = D.ix[t], w = D.w[t]; let f = 0; for (let q = 0; q < 5; q++) f += B.fr[j * 5 + q] / 250 * mix[q]; const v = 2 * f * (1 - f) * w * w; all += v; if (d[j] === 3) { sum += 2 * f * w; continue; } got += v; n++; sum += d[j] * w; parts.push({ id: rs[j] ? 'rs' + rs[j] : B.ch[j] + ':' + B.pos[j], ch: B.ch[j], pos: B.pos[j], al: B.PAIR[B.al[j]][1], d: d[j], w: w * u, avg: 2 * f, diff: (d[j] - 2 * f) * w * u }); }
+    if (got < all * .9) return null; const z = (sum - m) / sd; let pc = 100 * cdf(z); if (D.q) { const Q = D.q; let i = Q.findIndex(x => x > z); pc = i < 0 ? 99.7 : i === 0 ? .3 : (i - 1 + (z - Q[i - 1]) / (Q[i] - Q[i - 1] || 1)) * 2.5; }
+    const pct = Math.min(99.99, Math.max(.01, pc)); parts.sort((a, b) => Math.abs(b.diff) - Math.abs(a.diff));
+    return { key, n, via: 0, fit: got / all, of: D.n, ok: true, sum: sum * u, mean: m * u, diff: z, sd: 1, z, zb: probit(pct / 100), bent: !!D.q, pct, parts, big: D };
+  }
   function score(G, key, mix) {
+    const L = bigScore(G, key, mix); if (L) return L;
     let sum = 0, mean = 0, va = 0, all = 0, n = 0, via = 0; const parts = [], P = K.P[key], big = [];
     for (const [id, al, w] of P) { const p = freq(id, al, mix), v = 2 * p * (1 - p) * w * w, d = G.calls[id]?.est ? null : count(G, id, al); all += v; if (d == null) { const s = standIn(G, id, al, w, mix); if (!s) continue; const u = 2 * s.q * (1 - s.q) * s.w * s.w; n++; via++; sum += s.d * s.w; mean += 2 * s.q * s.w; va += u; big.push([u, s.q, s.w, s.d]); parts.push({ id: s.x, al: s.a, d: s.d, w: s.w, avg: 2 * s.q, diff: (s.d - 2 * s.q) * s.w, via: id, r2: s.r2 }); continue; } n++; sum += d * w; mean += 2 * p * w; va += v; big.push([v, p, w, d]); parts.push({ id, al, d, w, avg: 2 * p, diff: (d - 2 * p) * w }); }
     const sd = Math.sqrt(va), z = sd ? (sum - mean) / sd : 0; parts.sort((a, b) => Math.abs(b.diff) - Math.abs(a.diff));
@@ -291,6 +313,6 @@ var Engine = (() => {
   }
   // A variants-only VCF leaves out sites that match the reference; optionally fill those in
   function assume(G, on) { for (const id in G.calls) if (G.calls[id].assumed) delete G.calls[id]; if (on) for (const id in V) if (!G.calls[id] && V[id][0] !== 'X') { const r = V[id][G.build === 38 ? 4 : 3]; if (V[id][5].includes(r)) G.calls[id] = { al: [r, r], assumed: true }; } }
-  return { V, POPS, LEN, BIN, Reader, readFile, stats, ancestry, score, sample, family, loadScan, scan, ready, scanList, geneCount, sampleScan, indel, oDel, nearest, kin, count, lineage, check, Store, count, freq, assume, fill, rng };
+  return { V, POPS, LEN, BIN, Reader, readFile, stats, ancestry, score, sample, family, loadScan, loadBig, scan, ready, scanList, geneCount, sampleScan, indel, oDel, nearest, kin, count, lineage, check, Store, count, freq, assume, fill, rng };
 })();
 if (typeof module !== 'undefined') module.exports = Engine;
