@@ -1373,6 +1373,14 @@
   content: "\e3eb";
   margin-left: -1em;
 }
+.ph-duotone.ph-ranking:before {
+  content: "\ed62";
+  opacity: 0.2;
+}
+.ph-duotone.ph-ranking:after {
+  content: "\ed63";
+  margin-left: -1em;
+}
 .ph-duotone.ph-record:before {
   content: "\e3ee";
   opacity: 0.2;
