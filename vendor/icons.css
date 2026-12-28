@@ -197,6 +197,14 @@
   content: "\e0e7";
   margin-left: -1em;
 }
+.ph-duotone.ph-bookmarks:before {
+  content: "\e0ec";
+  opacity: 0.2;
+}
+.ph-duotone.ph-bookmarks:after {
+  content: "\e0ed";
+  margin-left: -1em;
+}
 .ph-duotone.ph-books:before {
   content: "\e758";
   opacity: 0.2;
@@ -549,6 +557,22 @@
   content: "\e1fd";
   margin-left: -1em;
 }
+.ph-duotone.ph-download:before {
+  content: "\e20a";
+  opacity: 0.2;
+}
+.ph-duotone.ph-download:after {
+  content: "\e20b";
+  margin-left: -1em;
+}
+.ph-duotone.ph-download-simple:before {
+  content: "\e20c";
+  opacity: 0.2;
+}
+.ph-duotone.ph-download-simple:after {
+  content: "\e20d";
+  margin-left: -1em;
+}
 .ph-duotone.ph-drop:before {
   content: "\e210";
   opacity: 0.2;
@@ -675,6 +699,14 @@
 }
 .ph-duotone.ph-file-arrow-up:after {
   content: "\e61f";
+  margin-left: -1em;
+}
+.ph-duotone.ph-file-pdf:before {
+  content: "\e702";
+  opacity: 0.2;
+}
+.ph-duotone.ph-file-pdf:after {
+  content: "\e703";
   margin-left: -1em;
 }
 .ph-duotone.ph-file-text:before {
@@ -1117,6 +1149,14 @@
   content: "\e7af";
   margin-left: -1em;
 }
+.ph-duotone.ph-network:before {
+  content: "\edde";
+  opacity: 0.2;
+}
+.ph-duotone.ph-network:after {
+  content: "\eddf";
+  margin-left: -1em;
+}
 .ph-duotone.ph-note:before {
   content: "\e348";
   opacity: 0.2;
@@ -1451,6 +1491,14 @@
 }
 .ph-duotone.ph-share:after {
   content: "\e409";
+  margin-left: -1em;
+}
+.ph-duotone.ph-share-network:before {
+  content: "\e408";
+  opacity: 0.2;
+}
+.ph-duotone.ph-share-network:after {
+  content: "\e40b";
   margin-left: -1em;
 }
 .ph-duotone.ph-shield-check:before {
