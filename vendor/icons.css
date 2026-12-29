@@ -485,6 +485,14 @@
   content: "\eabf";
   margin-left: -1em;
 }
+.ph-duotone.ph-cross:before {
+  content: "\e8a0";
+  opacity: 0.2;
+}
+.ph-duotone.ph-cross:after {
+  content: "\e8a1";
+  margin-left: -1em;
+}
 .ph-duotone.ph-crown:before {
   content: "\e614";
   opacity: 0.2;
@@ -941,6 +949,14 @@
   content: "\e2a9";
   margin-left: -1em;
 }
+.ph-duotone.ph-heart-break:before {
+  content: "\ebe8";
+  opacity: 0.2;
+}
+.ph-duotone.ph-heart-break:after {
+  content: "\ebe9";
+  margin-left: -1em;
+}
 .ph-duotone.ph-heart-half:before {
   content: "\ec48";
   opacity: 0.2;
@@ -1109,6 +1125,14 @@
   content: "\e30d";
   margin-left: -1em;
 }
+.ph-duotone.ph-megaphone:before {
+  content: "\e324";
+  opacity: 0.2;
+}
+.ph-duotone.ph-megaphone:after {
+  content: "\e325";
+  margin-left: -1em;
+}
 .ph-duotone.ph-memory:before {
   content: "\e9c4";
   opacity: 0.2;
@@ -1195,6 +1219,14 @@
 }
 .ph-duotone.ph-orange-slice:after {
   content: "\ed37";
+  margin-left: -1em;
+}
+.ph-duotone.ph-palette:before {
+  content: "\e6c8";
+  opacity: 0.2;
+}
+.ph-duotone.ph-palette:after {
+  content: "\e6c9";
   margin-left: -1em;
 }
 .ph-duotone.ph-park:before {
@@ -1867,5 +1899,13 @@
 }
 .ph-duotone.ph-x:after {
   content: "\e4f7";
+  margin-left: -1em;
+}
+.ph-duotone.ph-x-circle:before {
+  content: "\e4f8";
+  opacity: 0.2;
+}
+.ph-duotone.ph-x-circle:after {
+  content: "\e4f9";
   margin-left: -1em;
 }
