@@ -2165,6 +2165,14 @@
   content: "\edd3";
   margin-left: -1em;
 }
+.ph-duotone.ph-toilet:before {
+  content: "\e79a";
+  opacity: 0.2;
+}
+.ph-duotone.ph-toilet:after {
+  content: "\e79b";
+  margin-left: -1em;
+}
 .ph-duotone.ph-tooth:before {
   content: "\e9cc";
   opacity: 0.2;
